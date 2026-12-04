@@ -1,0 +1,13 @@
+# Files in the repo that are not part of the site
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+.DS_Store
+Thumbs.db
+.claude
+.wrangler
+.dev.vars*
+.env*
+node_modules
+.npmrc
