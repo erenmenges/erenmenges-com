@@ -51,9 +51,11 @@ body {
 }
 .hero h1 { margin: 0; }
 .hero p:last-child { margin-bottom: 0; }
+.links { font-size: 32px; margin-top: -0.3em; }
 @media (max-width: 600px) {
   .main-photo { float: none; margin-left: 0; display: block; width: 100% !important; }
   .hero { display: block; min-height: 0; }
+  .links { font-size: 27px; }
 }
 p {
   margin-bottom: 1.1rem;
@@ -95,7 +97,7 @@ ul ul {
 <b>Hi! I'm Eren.</b> I'm a 21 year old junior at NYU majoring in CS. I like singing, hiking, humbling business majors, and being mom's most handsome&nbsp;son.
 </p>
 <p>
-<b>I also like being able to train and run LLMs on devices I own.</b> This summer I might have overdone&nbsp;that:
+<b>I also like being able to train and run LLMs on devices I own.</b> Last summer I might have overdone&nbsp;that:
 </p>
 </div>
 </div>
@@ -113,12 +115,15 @@ ul ul {
 <a href="https://github.com/erenmenges/concurrent-llm-inference-server">code</a>
 </li>
 <li>
-<b>MLX</b> &mdash; I found a bug in Apple's ML framework and submitted a fix. It got merged the next day.<br>
-<a href="https://github.com/ml-explore/mlx/pull/4215">PR #4215</a>
+<b>MLX</b> &mdash; I fixed two bugs in Apple's open-source ML framework. Both got merged within a day.<br>
+<a href="https://github.com/ml-explore/mlx/pull/4215">PR #4215</a> & <a href="https://github.com/ml-explore/mlx/pull/5072">PR #5072</a>
 </li>
 </ul>
 <p>
-I'm looking for a Summer 2027 SWE/MLE internship! Contact me at <a href="mailto:eren.menges@nyu.edu">eren.menges@nyu.edu</a>. Here's my <a href="images/resume.pdf">resume</a>, <a href="https://www.linkedin.com/in/eren-menges/">LinkedIn</a>, and <a href="https://github.com/erenmenges">GitHub</a>.
+I'm looking for a Summer 2027 SWE/MLE internship! Contact me at <a href="mailto:eren.menges@nyu.edu">eren.menges@nyu.edu</a>.
+</p>
+<p class="links">
+<a href="images/resume.pdf">Resume</a> &middot; <a href="https://www.linkedin.com/in/eren-menges/">LinkedIn</a> &middot; <a href="https://github.com/erenmenges">GitHub</a>
 </p>
 <p>
 Take a look around. No vibe-coded UI. Loads under 0.2s.
@@ -126,7 +131,7 @@ Take a look around. No vibe-coded UI. Loads under 0.2s.
 <h2>Latest Work</h2>
 <h3>Avenue &mdash; <a href="https://github.com/erenmenges/Avenue">code</a> &middot; <a href="https://huggingface.co/erenmenges/Avenue/tree/main">models</a> &middot; <a href="https://erenmenges.com/writings/how-ternary-works/">explainer</a></h3>
 <p>
-This summer I wanted to do ML research, but I couldn't find a research internship. I cold-emailed a lot of professors and most of them ghosted me. That left me with no lab and no compute. I just had my MacBook Pro.
+Last summer I wanted to do ML research, but I couldn't find a research internship. I cold-emailed a lot of professors and most of them ghosted me. That left me with no lab and no compute. I just had my MacBook Pro.
 </p>
 <p>
 I trained six language models from scratch on it (20M/40M/60M, each in BF16 and ternary). Ternary means every weight is either -1, 0, or 1. It took 43 hours to train all of them. I wrote the tokenizer, the Transformer, the training pipeline, and the inference stack myself, and I can tell you what each function does by heart.
